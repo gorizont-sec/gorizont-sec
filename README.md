@@ -95,6 +95,8 @@ For project-related questions, suggestions, or collaboration, the best place to 
 
 - 🐙 [GitHub: @gorizont-sec](https://github.com/gorizont-sec)
 - 🤖 [Multiverse Bot Dashboard](https://multiverse-bot-dashboard.vercel.app/)
+- 🌐 [t.me @gorizont-sec]
+  (t.me/gorizontsec)
 
 Please use public project discussions or issues for technical conversations. I don't publish private contact details here.
 
